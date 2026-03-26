@@ -1,0 +1,11 @@
+<div class="log-wrapper">
+  <h2>Event Log</h2>
+  <div class="log-container" #logContainer>
+    <div *ngFor="let entry of entries" class="log-entry" [ngClass]="entry.cssClass">
+      <span class="log-ts">{{ entry.timestamp | date:'HH:mm:ss' }}</span>
+      <span class="log-type">{{ entry.eventType }}</span>
+      <span class="log-detail">{{ entry.detail }}</span>
+    </div>
+    <div *ngIf="entries.length === 0" class="log-empty">No events yet — submit a prompt above.</div>
+  </div>
+</div>

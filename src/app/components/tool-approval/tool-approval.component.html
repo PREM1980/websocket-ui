@@ -1,0 +1,12 @@
+<div class="tool-approval" *ngIf="pendingApproval">
+  <h2>&#x26A0; Tool Approval Required</h2>
+  <p>The agent wants to run a tool. Please review and approve or reject:</p>
+  <div class="tool-request">
+    <h3>Tool: <span class="tool-name">{{ pendingApproval.tool_name }}</span></h3>
+    <pre class="tool-input">{{ formattedToolInput }}</pre>
+  </div>
+  <div class="approval-buttons">
+    <button type="button" class="approve" (click)="approveTool()">Approve</button>
+    <button type="button" class="reject" (click)="rejectTool()">Reject</button>
+  </div>
+</div>

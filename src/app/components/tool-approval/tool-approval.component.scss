@@ -1,0 +1,47 @@
+.tool-approval {
+  padding: 16px;
+  border: 2px solid #f0ad4e;
+  border-radius: 6px;
+  background-color: #fffdf0;
+  margin: 12px 0;
+
+  h2 { color: #856404; margin-bottom: 8px; }
+
+  .tool-name {
+    font-family: monospace;
+    background: #eee;
+    padding: 2px 6px;
+    border-radius: 3px;
+  }
+
+  .tool-input {
+    background: #1e1e1e;
+    color: #d4d4d4;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    overflow-x: auto;
+    max-height: 200px;
+    overflow-y: auto;
+  }
+
+  .approval-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+
+    button {
+      padding: 10px 24px;
+      font-size: 15px;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .approve { background: #1a6e2e; color: white; }
+    .approve:hover { background: #145523; }
+    .reject { background: #a71d2a; color: white; }
+    .reject:hover { background: #871523; }
+  }
+}

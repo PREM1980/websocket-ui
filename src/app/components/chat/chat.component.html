@@ -1,0 +1,27 @@
+<div class="chat-container">
+  <h2>Agent Prompt</h2>
+  <div class="input-area">
+    <input
+      type="text"
+      [(ngModel)]="callbackUrl"
+      placeholder="Callback URL"
+      [disabled]="isRunning"
+    />
+    <input
+      type="text"
+      [(ngModel)]="callbackToken"
+      placeholder="Callback Token"
+      [disabled]="isRunning"
+    />
+    <input
+      type="text"
+      [(ngModel)]="prompt"
+      (keyup.enter)="runAgent()"
+      placeholder="Ask the agent..."
+      [disabled]="isRunning"
+    />
+    <button (click)="runAgent()" [disabled]="isRunning">Submit</button>
+    <button (click)="cancelSession()" *ngIf="isRunning">Cancel</button>
+  </div>
+  <div class="status" *ngIf="statusMessage">{{ statusMessage }}</div>
+</div>
