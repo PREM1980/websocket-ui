@@ -1069,7 +1069,7 @@ git commit -m "feat: wire MessageLogComponent to display all server agent events
 ```html
 <!-- src/app/app.component.html -->
 <div class="container">
-  <h1>DuploCloud Agent</h1>
+  <h1>Claude Agent</h1>
   <app-chat></app-chat>
   <app-tool-approval></app-tool-approval>
   <app-message-log></app-message-log>
